@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boat Cleaning – Detalhe Náutico Premium</title>
+
+    <style>
+        :root {
+            --azul-profundo: #03101F;
+            --azul-luxo: #0A253D;
+            --dourado: #C9A44F;
+            --branco: #FFFFFF;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--azul-profundo);
+            color: var(--branco);
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: linear-gradient(180deg, #020D18 0%, #0A253D 100%);
+            padding: 70px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--dourado);
+        }
+
+        header img {
+            width: 220px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 56px;
+            margin: 10px 0;
+            letter-spacing: 3px;
+            font-weight: 300;
+            color: var(--dourado);
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        /* --- CONTAINER --- */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 60px auto;
+            background: var(--azul-luxo);
+            padding: 45px;
+            border-radius: 14px;
+            border: 2px solid rgba(201,164,79,0.25);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 30px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: var(--dourado);
+            letter-spacing: 1px;
+        }
+
+        ul {
+            line-height: 2;
+            font-size: 19px;
+            padding-left: 25px;
+        }
+
+        ul li {
+            margin-bottom: 5px;
+        }
+
+        /* --- CONTACTO --- */
+        .contact {
+            text-align: center;
+            margin-top: 45px;
+            font-size: 21px;
+        }
+
+        .contact a {
+            color: var(--dourado);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* --- BOTÃO --- */
+        .cta-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 18px 40px;
+            background: var(--dourado);
+            color: var(--azul-profundo);
+            border-radius: 6px;
+            font-size: 22px;
+            text-decoration: none;
+            letter-spacing: 1px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #e6c97a;
+            transform: scale(1.05);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            margin-top: 60px;
+            padding: 25px;
+            text-align: center;
+            background-color: #020D18;
+            font-size: 14px;
+            border-top: 2px solid var(--dourado);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="FCF46144-B421-4CCF-8738-C37A5E188E8E.jpeg" alt="Boat Cleaning Logo">
+    <h1>Boat Cleaning</h1>
+    <p>Detalhe Náutico Premium • Cuidado • Rigor • Excelência</p>
+</header>
+
+<div class="container">
+
+    <h2>Serviços Premium</h2>
+    <ul>
+        <li>✔ Lavagem exterior premium com produtos náuticos</li>
+        <li>✔ Limpeza e higienização profunda de interiores</li>
+        <li>✔ Remoção de salitre avançada</li>
+        <li>✔ Polimento de casco e convés</li>
+        <li>✔ Proteção cerâmica náutica</li>
+        <li>✔ Detalhe profissional completo</li>
+        <li>✔ Manutenção estética programada</li>
+    </ul>
+
+    <h2>Excelência em cada detalhe</h2>
+    <ul>
+        <li>✔ Técnicos especializados em embarcações</li>
+        <li>✔ Produtos topo de gama certificados</li>
+        <li>✔ Acabamentos de nível profissional</li>
+        <li>✔ Serviço rigoroso e seguro</li>
+        <li>✔ Ideal para iates, lanchas, semirrígidos e embarcações premium</li>
+    </ul>
+
+    <div class="contact">
+        <p><strong>📞 Telefone:</strong> <a href="tel:+351927311006">927 311 006</a></p>
+        <p><strong>📸 Instagram:</strong> <a href="https://instagram.com/boat_cleaning">@boat_cleaning</a></p>
+        <p><strong>🏢 Empresa:</strong> Boat Cleaning</p>
+
+        <a class="cta-btn" href="tel:+351927311006">PEDIR ORÇAMENTO</a>
+    </div>
+</div>
+
+<footer>
+    © 2025 Boat Cleaning – Serviços Premium de Detalhe Náutico. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
